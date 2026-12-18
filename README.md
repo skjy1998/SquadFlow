@@ -4,7 +4,7 @@
 
 축구팀 운영에 어려움을 겪는 팀 회장을 보며 시작한 개인 프로젝트입니다. 서로 다른 방식으로 관리되던 경기 일정, 참석 여부, 전술, 기록, 회비를 하나의 웹 서비스에서 관리하도록 구현했습니다.
 
-[로그인 없이 데모 체험](https://team98-urfk.vercel.app/demo/dashboard) · [배포 서비스](https://team98-urfk.vercel.app/)
+[로그인 없이 데모 체험](https://squadflow-fc.vercel.app/demo/dashboard) · [배포 서비스](https://squadflow-fc.vercel.app/)
 
 ![SquadFlow 대시보드](readme-assets/dashboard.png)
 
